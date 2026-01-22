@@ -3,9 +3,11 @@ import Rating from "./components/rating/Rating";
 
 function App() {
   return (
-    <>
-      <Rating />
-    </>
+    <main className="min-h-screen flex items-center">
+      <div className="w-full">
+        <Rating title="How do you feel about our survice?" />
+      </div>
+    </main>
   );
 }
 
